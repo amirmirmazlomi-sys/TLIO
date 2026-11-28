@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>TLIO</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      color: #f2f0ed;
+      background: #050608 url("background.png") center center / cover no-repeat fixed;
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+      position: relative;
+      isolation: isolate;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        90deg,
+        rgba(0,0,0,.50),
+        rgba(0,0,0,.32) 50%,
+        rgba(0,0,0,.52)
+      ), rgba(0,0,0,.22);
+    }
+    main {
+      width: min(100%, 1000px);
+      padding: 24px 12px;
+      text-shadow: 0 2px 24px rgba(0,0,0,.9);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6.5vw, 5rem);
+      line-height: 1.15;
+      font-weight: 400;
+      letter-spacing: -.035em;
+    }
+    .mark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(14px, 3vw, 34px);
+      margin: 28px auto 0;
+      color: rgba(245,242,238,.88);
+      font-family: Arial, sans-serif;
+      font-size: clamp(.85rem, 2vw, 1.15rem);
+      letter-spacing: .75em;
+      padding-left: .75em;
+    }
+    .mark::before, .mark::after {
+      content: "";
+      width: clamp(28px, 12vw, 150px);
+      height: 1px;
+      background: rgba(225,225,225,.42);
+    }
+    .subtitle {
+      margin: 18px 0 0;
+      color: rgba(235,232,228,.76);
+      font-size: clamp(.75rem, 1.8vw, 1rem);
+      letter-spacing: .32em;
+    }
+    @media (max-width: 600px) {
+      body {
+        background-attachment: scroll;
+        background-position: center center;
+      }
+      main { padding: 18px 4px; }
+      h1 { font-size: clamp(2rem, 9vw, 3.2rem); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Help me, I lost my soul</h1>
+    <div class="mark">TLIO</div>
+    <p class="subtitle">The Life Is Over</p>
+  </main>
+</body>
+</html>
